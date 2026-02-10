@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="Css/styles.css" rel="stylesheet">
+    <title>Audit Activity</title>
+</head>
+    <body>
+        <header>
+            <div class="heading">
+                <h1>Audit Activity</h1>
+                <h4>Recent security and configuration events</h4>
+            </div>
+            <div class="action-buttons">
+                <button class="refresh-button">Refresh</button>
+                <button class="export-button">Export</button>
+            </div>
+        </header>
+        <main>
+            <section>
+                <div class="summary-metric-container">
+                    <div class="metric-card">
+                        <p class="metric-title">TOTAL EVENTS</p>
+                        <p class="metric-value">312</p>
+                    </div>
+                     <div class="metric-card">
+                        <p class="metric-title">HIGH RISK</p>
+                        <p class="metric-value">14</p>
+                    </div>
+                     <div class="metric-card">
+                        <p class="metric-title">FAILED</p>
+                        <p class="metric-value">6</p>
+                    </div>
+                     <div class="metric-card">
+                        <p class="metric-title">ACTORS</p>
+                        <p class="metric-value">11</p>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="audit-card-container">
+                    <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>Login failed (invalid credentials)</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity high">HIGH</p>
+                                <p class="audit-outcome fail">FAIL</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Aiden Brooks</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.10.4.22</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">User</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">USR-1042-LONG-ID-EXAMPLE-TO-TEST-ELLIPSIS</div>
+                        </div>
+                    </div>
+                   <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>Role updated (permissions changed)</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity medium">MED</p>
+                                <p class="audit-outcome pass">SUCCESS</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Maya Patel</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.10.1.18</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">Role</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">ROL-220</div>
+                        </div>
+                    </div>
+                    <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>Risk threshold changed for transaction scoring engine</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity high">HIGH</p>
+                                <p class="audit-outcome pass">SUCCESS</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Ethan Reed</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.11.3.9</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">Config</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">CFG-77</div>
+                        </div>
+                    </div>
+                    <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>User created</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity low">LOW</p>
+                                <p class="audit-outcome pass">SUCCESS</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Sofia Nguyen</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.10.8.41</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">User</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">USR-1108</div>
+                        </div>
+                    </div>
+                    <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>Permission denied while updating watchlist entry</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity medium">MED</p>
+                                <p class="audit-outcome fail">FAIL</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Noah Carter</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.10.2.63</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">WatchlistEntry</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">WL-8891</div>
+                        </div>
+                    </div>
+                    <div class="audit-card">
+                        <div class="audit-title">
+                            <div>
+                                <h3>Session revoked (security policy trigger)</h3>
+                                <p class="timestamp">2025-12-19 10:42</p>
+                            </div>
+                            <div class="audit-badges">
+                                <p class="audit-severity high">HIGH</p>
+                                <p class="audit-outcome pass">SUCCESS</p>
+                            </div>
+                        </div>
+                        <div class="audit-metadata">
+                            <div class="meta-label">Actor</div>
+                            <div class="meta-value">Liam Johnson</div>
+
+                            <div class="meta-label">IP</div>
+                            <div class="meta-value">10.10.9.12</div>
+
+                            <div class="meta-label">Entity</div>
+                            <div class="meta-value">Session</div>
+
+                            <div class="meta-label">ID</div>
+                            <div class="meta-value">SESS-55102</div>
+                        </div>
+                    </div>
+            </section>
+        </main>
+    </body>
+</html>
