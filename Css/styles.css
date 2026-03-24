@@ -1,14 +1,23 @@
 body{
-    width: 60%;
-    margin: auto;
-    align-items: center;
-    background: linear-gradient(180deg,#f9fafb 0%,#eef2f7 100%
-  );
+    background: linear-gradient(180deg,#f9fafb 0%,#eef2f7 100%);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
 }
 
 header{
     display: flex;
     justify-content: space-between;
+}
+
+.subheading{
+    font-size: 16px;
+    font-weight: normal;
+    color: #666;
 }
 
 .action-buttons{
@@ -17,21 +26,21 @@ header{
     align-items: center;
 }
 
-.refresh-button{
-    background-color: white;
+.button {
     padding: 10px 20px;
     border-radius: 15px;
-    border: none;
     cursor: pointer;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.refresh-button{
+    background-color: white;
     height: auto;
 }
 
 .export-button{
     background-color: #3e6cea;
-    padding: 10px 20px;
-    border-radius: 15px;
-    cursor: pointer;
-    border: none;
     color: white;
 }
 
@@ -48,21 +57,23 @@ header{
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.metrtic-title{
+.metric-title{
     font-size: 14px;
     color: #888;
+    display: block;
 }
 
 .metric-value{
     font-size: 24px;
     font-weight: bold;  
     color: #333;
+    display: block;
+    margin-top: 10px;
 }
 
 .audit-card-container{
     margin-top: 20px;
     display: grid;
-    grid-template-rows: repeat(6, 1fr);
     gap: 20px;
 }
 
@@ -71,12 +82,14 @@ header{
     border-radius: 10px;
     padding: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 150ms ease, box-shadow 150ms ease;
 }
 
 .audit-card:hover{
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
     transform: translateY(-4px);
 }
+
 .audit-title{
     display: flex;
     justify-content: space-between;
